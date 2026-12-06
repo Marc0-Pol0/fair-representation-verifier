@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+
+# Outputs
+trained_model.pth
+gurobi.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
